@@ -23,7 +23,7 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/in/varshith-j/",
   instagram: "https://www.instagram.com/_.varshith_.7/",
   resumePath: "/documents/Varshith_Julakanti_Resume.pdf",
-  url: "https://varshith.vercel.app",
+  url: "https://varshith-julakanti.vercel.app",
   portraitPath: "/images/profile/varshith-sketch.jpg",
   originalPortraitPath: "/images/profile/varshith-original.jpg",
   avatarPath: "/images/profile/varshith-avatar.jpg",
