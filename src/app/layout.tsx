@@ -67,6 +67,9 @@ export const metadata: Metadata = {
       "AI Engineer building intelligent systems across Generative AI, Agentic AI, and Machine Learning.",
     images: [SITE.portraitPath],
   },
+  verification: {
+  google: "eu_g53DZNooB_YAmvdwqVkv-UWJIr8WimU7h01ulGfU",
+  },
   robots: {
     index: true,
     follow: true,
